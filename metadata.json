@@ -1,0 +1,5 @@
+{
+  "name": "Leads Scraping",
+  "description": "A React adaptation of a lead scraping workflow. Uses Gemini to generate optimized search queries and synthetic lead data, simulating a browser automation pipeline.",
+  "requestFramePermissions": []
+}
